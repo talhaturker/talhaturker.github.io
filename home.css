@@ -190,3 +190,16 @@ body.lb-open { overflow: hidden; }
   .lb-stage { padding: 60px 8px 16px; }
   .lb-nav { display: none; }
 }
+
+/* ---------- Store not live yet: "Coming soon" badge ---------- */
+.soon-badge {
+  display: inline-flex; flex-direction: column; justify-content: center;
+  height: 48px; padding: 0 16px; line-height: 1.1;
+  border: 1px dashed #4a4a56; border-radius: 9px;
+  background: #101014; color: var(--muted); cursor: default;
+}
+.soon-badge small { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+.soon-badge b { font-size: 1rem; color: var(--text); font-weight: 600; }
+
+/* 9:16 screenshot sets */
+.shots.r916 .shot { aspect-ratio: 9 / 16; }

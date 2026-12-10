@@ -13,7 +13,14 @@
       privacy: 'Privacy Policy', terms: 'Terms of Use',
       privacy_s: 'Privacy', terms_s: 'Terms', delete_acc: 'Account deletion',
       soon: 'More games coming soon',
-      legal: 'Privacy & legal'
+      legal: 'Privacy & legal',
+      soon_badge: 'Coming soon',
+      gl_tag: 'A block puzzle adventure',
+      gl_desc: 'Every level hides gems in the 8×8 board. Place your pieces, complete a row or a column and set the gems free.',
+      mb_tag: 'A sorting puzzle',
+      mb_desc: 'Stock the shelves, serve the queue and keep your market buzzing. Crates roll in from the warehouse: tap the one at the front and it goes onto the shelf.',
+      zb_tag: 'Light the night, stop the zombies',
+      zb_desc: 'Zombies walk only on dark roads. Place lamps on the board, cut their path with light and keep them away from the houses.'
     },
     tr: {
       tag: 'Oyun ve uygulama geliştiren bağımsız stüdyo',
@@ -23,7 +30,14 @@
       privacy: 'Gizlilik Politikası', terms: 'Kullanım Şartları',
       privacy_s: 'Gizlilik', terms_s: 'Şartlar', delete_acc: 'Hesap silme',
       soon: 'Yeni oyunlar yolda',
-      legal: 'Gizlilik ve şartlar'
+      legal: 'Gizlilik ve şartlar',
+      soon_badge: 'Yakında',
+      gl_tag: 'Bir blok bulmaca macerası',
+      gl_desc: 'Her bölüm 8×8 tahtaya taşlar saklar. Parçaları yerleştir, bir satırı ya da sütunu tamamla, taşları kurtar.',
+      mb_tag: 'Bir sıralama bulmacası',
+      mb_desc: 'Rafları doldur, kuyruğu erit, marketini canlı tut. Koliler depo bantlarından gelir: öndekine dokun, reyona yerleşsin.',
+      zb_tag: 'Geceyi aydınlat, zombileri durdur',
+      zb_desc: 'Zombiler yalnız karanlık yoldan yürür. Tahtaya lambalarını koy, yollarını ışıkla kes, onları evlerden uzak tut.'
     }
   };
   function setLang(l, persist) {
